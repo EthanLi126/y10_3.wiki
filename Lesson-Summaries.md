@@ -1,4 +1,4 @@
-#Lesson Summaries#
+# Lesson Summaries #
 
 | Date:  | Summary: |
 | ------------- | ------------- |
