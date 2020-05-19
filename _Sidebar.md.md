@@ -5,9 +5,8 @@ Changelog/Lesson Summaries
 - [[Lesson Summaries]]
 
 
-Features
+Features (that kind of require explaining)
 - [[Custom Menu Button]]
 - [[Search Bar]]
-- [[Wheel-Specific Overlay]]
 - [[Menu Overlay]]
 
