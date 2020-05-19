@@ -4,7 +4,6 @@ Shown in Figure 1, I used both arrays and an if statement to toggle the menu ove
 
 The else statement does the inverse in terms of classes, while setting the hight of the overlays to "h[1]", which corresponds to 100% in the array "h".
 
-##Figure 1
-
+## Figure 1
 ![](https://github.com/EthanLi126/y10_3/blob/master/writeup/menuif.png)
 
