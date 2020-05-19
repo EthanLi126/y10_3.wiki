@@ -7,4 +7,7 @@ Changelog/Lesson Summaries
 
 Features
 - [[Custom Menu Button]]
-- [[filler]]
+- [[Search Bar]]
+- [[Wheel-Specific Overlay]]
+- [[Menu Overlay]]
+
