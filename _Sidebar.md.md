@@ -5,7 +5,7 @@ Changelog/Lesson Summaries
 - [[Lesson Summaries]]
 
 
-Features (that kind of require explaining)
+Features
 - [[Custom Menu Button]]
 - [[Search Bar]]
 - [[Menu Overlay]]
